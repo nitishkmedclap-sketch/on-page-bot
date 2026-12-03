@@ -1,0 +1,12 @@
+# Never commit secret API keys or local environment settings
+.env
+
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Streamlit / editor local files
+.streamlit/secrets.toml
+*.log
